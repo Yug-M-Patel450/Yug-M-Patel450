@@ -24,7 +24,7 @@
 
 ### Programming Languages
 <p>
-  <img src="https://skillicons.dev/icons?i=python,cpp,c,mysql" />
+  <img src="https://skillicons.dev/icons?i=python,cpp,c" />
 </p>
 
 ### AI / ML & Data Science
